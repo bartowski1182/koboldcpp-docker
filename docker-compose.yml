@@ -26,8 +26,6 @@ services:
         "/app/models/${MODEL}",
         "--port",
         "80",
-        "--blasthreads",
-        "${BLASTHREADS}",
         "--threads",
         "${THREADS}",
         "--usemlock",
